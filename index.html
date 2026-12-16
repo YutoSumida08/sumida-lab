@@ -163,6 +163,18 @@ section{padding:clamp(48px,7vw,96px) max(4vw,16px) 0}
 .pi h3{font-weight:500;font-size:20px;margin:0}
 .pi h3 span{font:400 15px var(--en),sans-serif;color:var(--mute);margin-left:10px}
 .pi p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.lk{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px!important}
+.lk a{font-family:var(--en),sans-serif;font-size:15px;color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px;min-height:32px;display:inline-flex;align-items:center}
+.cv{border-top:1px solid var(--rule);margin-top:14px;max-width:720px}
+.cv+.cv{margin-top:0}
+.cv summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:10px;font-weight:500;font-size:15px}
+.cv summary::-webkit-details-marker{display:none}
+.cv summary::before{content:"";width:7px;height:7px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:rotate(-45deg);transition:transform .2s}
+.cv[open] summary::before{transform:rotate(45deg)}
+.cv summary:focus-visible{outline:1px solid var(--ink)}
+.tl{list-style:none;margin:2px 0 16px;padding:0;font-size:14.5px;line-height:1.7}
+.tl li{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:12px;padding:5px 0}
+.tl .y{color:var(--mute);font-family:var(--en),sans-serif}
 @media(max-width:480px){.pi{grid-template-columns:minmax(0,1fr)}.ph{max-width:130px}}
 </style>
 <section id="members">
@@ -171,7 +183,10 @@ section{padding:clamp(48px,7vw,96px) max(4vw,16px) 0}
 <img class="ph" src="sumida.jpg" width="232" height="290" alt="隅田有人">
 <div><h3>隅田 有人<span>Yuto Sumida</span></h3>
 <p>教授　博士（工学）</p>
-<p>学生メンバーは2027年4月以降に掲載。</p></div>
+<p>学生メンバーは2027年4月以降に掲載。</p>
+<p class="lk"><a href="https://researchmap.jp/nichem">researchmap ↗</a><a href="https://orcid.org/0000-0002-6524-5952">ORCID ↗</a></p>
+<details class="cv"><summary>経歴</summary><ol class="tl"><li><span class="y">2005年</span><span>京都薬科大学 薬学部 製薬化学科 卒業</span></li><li><span class="y">2007年</span><span>京都薬科大学大学院 薬学研究科 修士課程 修了</span></li><li><span class="y">2009年</span><span>日本学術振興会 特別研究員（DC2）</span></li><li><span class="y">2009年</span><span>カナダ・トロント大学 短期留学</span></li><li><span class="y">2010年</span><span>京都大学大学院 工学研究科 材料化学専攻 博士後期課程 修了、博士（工学）</span></li><li><span class="y">2010年</span><span>日本学術振興会 特別研究員（PD）、米国ハーバード大学 博士研究員</span></li><li><span class="y">2011年</span><span>東京医科歯科大学大学院 疾患生命科学研究部 特任助教</span></li><li><span class="y">2012年</span><span>東京医科歯科大学 生体材料工学研究所 助教</span></li><li><span class="y">2014年</span><span>理化学研究所 生命機能科学研究センター 研究員</span></li><li><span class="y">2019年</span><span>金沢大学 医薬保健研究域 薬学系 助教</span></li><li><span class="y">2023年</span><span>東京医科歯科大学 生体材料工学研究所 准教授</span></li><li><span class="y">2024年</span><span>東京科学大学 総合研究院 生体材料工学研究所 准教授（改組による）</span></li><li><span class="y">2027年</span><span>芝浦工業大学 工学部 物質化学課程 教授（着任予定）</span></li></ol></details>
+<details class="cv"><summary>受賞歴</summary><ol class="tl"><li><span class="y">2015年</span><span>富士フイルム研究企画賞（有機合成化学協会）</span></li><li><span class="y">2018年</span><span>日本薬学会 関西支部 奨励賞</span></li><li><span class="y">2022年</span><span>日本薬学会 化学系薬学部会賞</span></li><li><span class="y">2024年</span><span>Thieme Chemistry Journals Award</span></li><li><span class="y">2025年</span><span>第47回 日本光医学・光生物学会 学術奨励賞</span></li></ol></details></div>
 </div>
 </section>
 
